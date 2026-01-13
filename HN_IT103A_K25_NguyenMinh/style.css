@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    border: 0;
+}
+.container{
+    background-color: #fff7ed;
+}
+.header{
+    width: 100%;
+    height: 50px;
+    background-color: #fde68a;
+    text-align: center;
+}
+.menu{
+    margin-top: 10px;
+    width: 100%;
+    height: 25px;
+    background-color: #fed7aa;
+    text-align: center;
+}
+.img{
+    margin-top: 30px;
+    text-align: center;
+}
+.information{
+    width: 100%;
+    height: 70px;
+    background-color: white;
+}
+h2{
+    padding-bottom: 19px;
+}
+.team{
+    margin-top: 15px;
+    width: 100%;
+    height: 100px;
+    background-color: white;
+}
+.list ol li:hover{
+    color: yellow;
+    background-color: #78350f;
+}
+.commit{
+    margin-top: 10px;
+    width: 100%;
+    height: 100px;
+    background-color: white;
+}
+a{
+    text-decoration: none;
+    
+}
